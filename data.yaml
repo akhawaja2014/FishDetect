@@ -1,0 +1,15 @@
+# ============================================================
+# Fish Detection Dataset Configuration
+# Dataset: Annotated Underwater Fish Detection (Mendeley)
+# ============================================================
+
+# Update these paths to match your local dataset location
+path: ./dataset          # Root directory of the dataset
+train: train/images      # Relative to 'path'
+val: valid/images        # Relative to 'path'
+test: test/images        # Relative to 'path'
+
+# Classes
+nc: 1                    # Number of classes
+names:
+  0: fish                # Class names (index: name)
