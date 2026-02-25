@@ -18,7 +18,7 @@ from ultralytics import YOLO
 # ──────────────────────────────────────────────
 # CONFIG
 # ──────────────────────────────────────────────
-WEIGHTS    = "./runs/fish_detection/yolov8s_run1/weights/best.pt"
+WEIGHTS    = "./runs/detect/runs/fish_detection/yolov8s_run1/weights/best.pt"
 CONF_THRES = 0.25       # Confidence threshold (lower = more detections, more false positives)
 IOU_THRES  = 0.45       # NMS IoU threshold (lower = fewer overlapping boxes)
 IMG_SIZE   = 640
